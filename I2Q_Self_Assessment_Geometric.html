@@ -3,11 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>I²Q Self-Assessment — Zukunftslust</title>
+<title>I²Q Self-Assessment · Zukunftslust</title>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -139,7 +137,7 @@
   .welcome-hero h1 span { color: var(--red); }
   .welcome-hero .subtitle {
     font-size: 1rem;
-    font-weight: 300;
+    font-weight: 400;
     color: var(--text-body);
     margin-bottom: 40px;
     line-height: 1.7;
@@ -160,7 +158,7 @@
     margin-bottom: 14px;
     color: var(--text-body);
     font-size: 0.92rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.7;
   }
   .welcome-info p:last-of-type { margin-bottom: 0; }
@@ -218,7 +216,7 @@
     color: var(--text-body);
     max-width: 480px;
     font-size: 0.95rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.7;
   }
 
@@ -277,7 +275,7 @@
     border: 1px solid var(--border-dim);
     padding: 20px 22px;
     font-size: 0.9rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.65;
     color: var(--text-body);
     transition: all var(--transition);
@@ -466,7 +464,7 @@
   .score-hero .score-sub {
     color: var(--text-muted);
     margin-top: 6px;
-    font-weight: 300;
+    font-weight: 400;
     font-size: 0.9rem;
   }
 
@@ -508,7 +506,7 @@
   .profile-section p {
     color: var(--text-body);
     font-size: 0.92rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.7;
   }
 
@@ -546,7 +544,7 @@
   .deepdive-cta p {
     color: var(--text-body);
     font-size: 0.88rem;
-    font-weight: 300;
+    font-weight: 400;
     margin-bottom: 18px;
     line-height: 1.7;
   }
@@ -617,7 +615,7 @@
     color: var(--text-bright);
     font-family: 'Inter', sans-serif;
     font-size: 0.92rem;
-    font-weight: 300;
+    font-weight: 400;
     padding: 14px 16px;
     outline: none;
     transition: border-color var(--transition);
@@ -672,7 +670,7 @@
   }
   .checkbox-text {
     font-size: 0.88rem;
-    font-weight: 300;
+    font-weight: 400;
     color: var(--text-body);
     line-height: 1.5;
   }
@@ -822,11 +820,11 @@
       <div class="welcome-ghost">I²Q</div>
       <p class="welcome-kicker">Self-Assessment</p>
       <h1>I²Q<br><span>Innovations&shy;intelligenz</span></h1>
-      <p class="subtitle">Entdecke dein persönliches Profil im Umgang mit Ungewissheit, Exploration und Innovation.</p>
+      <p class="subtitle">Entdecke dein Profil im Umgang mit Ungewissheit und Neuem.</p>
 
       <div class="welcome-info">
-        <p>Dieses Assessment zeigt dir, wie du mit Ungewissheit, Exploration und Innovation umgehst — auf drei Ebenen: Wie du Situationen <strong>erkennst</strong>, ob du emotional <strong>bereit</strong> bist, und wie du deinen Kontext <strong>gestaltest</strong>.</p>
-        <p>Du siehst jeweils zwei Aussagen. Wähle auf der Skala dazwischen, welche besser zu dir passt — und wie stark. <em>Ein Klick genügt.</em></p>
+        <p>Das Assessment folgt den drei Komponenten des I²Q-Modells: wie du Situationen <strong>erkennst</strong>, wie <strong>bereit</strong> du bist, dich auf Ungewissheit einzulassen, und wie du deinen Kontext <strong>gestaltest</strong>.</p>
+        <p>Zu jeder Frage siehst du zwei Aussagen. Beide beschreiben eine vertretbare Haltung, es gibt keine richtige Antwort. Wähle auf der Skala, welche Aussage eher auf dich zutrifft und wie deutlich. Antworte so, wie du dich im Arbeitsalltag verhältst, nicht so, wie du es dir wünschst. <em>Ein Klick genügt.</em></p>
         <div class="welcome-meta">
           <span><strong>24</strong> Fragen</span>
           <span><strong>~8</strong> Minuten</span>
@@ -845,7 +843,7 @@
     <div class="component-intro">
       <span class="component-badge badge-erkennen">Komponente 1 von 3</span>
       <h2>Erkennen</h2>
-      <p>Die kognitive Komponente: Kannst du erkennen, ob eine Situation mit bekannten Regeln funktioniert — oder ob du dich auf unbekanntem Terrain bewegst?</p>
+      <p>Die kognitive Komponente. Erkennst du, ob eine Situation nach bekannten Regeln funktioniert oder ob du dich auf unbekanntem Terrain bewegst?</p>
       <div class="footer-actions" style="margin-top:36px">
         <button class="btn btn-primary" onclick="startComponent('erkennen')">Weiter</button>
       </div>
@@ -856,7 +854,7 @@
     <div class="component-intro">
       <span class="component-badge badge-bereitschaft">Komponente 2 von 3</span>
       <h2>Bereitschaft</h2>
-      <p>Die emotionale Komponente: Bist du innerlich verfügbar, dich auf das Unbekannte einzulassen — auch wenn es bedeutet, deinen Expertenstatus loszulassen?</p>
+      <p>Die emotionale Komponente. Kannst du dich auf Unbekanntes einlassen, auch wenn du dafür deinen Expertenstatus vorübergehend ablegen musst?</p>
       <div class="footer-actions" style="margin-top:36px">
         <button class="btn btn-primary" onclick="startComponent('bereitschaft')">Weiter</button>
       </div>
@@ -867,7 +865,7 @@
     <div class="component-intro">
       <span class="component-badge badge-gestaltung">Komponente 3 von 3</span>
       <h2>Gestaltung</h2>
-      <p>Die kontextuelle Komponente: Kannst du für dich und andere die Bedingungen schaffen, unter denen Exploration möglich wird?</p>
+      <p>Die kontextuelle Komponente. Schaffst du für dich und andere Bedingungen, unter denen Exploration möglich wird?</p>
       <div class="footer-actions" style="margin-top:36px">
         <button class="btn btn-primary" onclick="startComponent('gestaltung')">Weiter</button>
       </div>
@@ -882,7 +880,7 @@
         <span class="question-capability" id="questionCapability">Welterkennung</span>
       </div>
 
-      <p class="question-prompt">Welche Aussage passt besser — und wie stark?</p>
+      <p class="question-prompt">Welche Aussage passt eher zu dir?</p>
 
       <div class="scale-container">
         <div class="scale-statements">
@@ -998,8 +996,8 @@
       <!-- ── SAVE & CONTACT SECTION ── -->
       <div class="result-card" id="downloadSection">
         <h3>Ergebnisse speichern</h3>
-        <p style="color:var(--text-body);font-size:0.92rem;font-weight:300;line-height:1.7;margin-bottom:24px;">
-          Speichere dein I²Q-Profil als PDF — dein Browser öffnet die Druckvorschau, dort wählst du „Als PDF speichern".
+        <p style="color:var(--text-body);font-size:0.92rem;font-weight:400;line-height:1.7;margin-bottom:24px;">
+          Speichere dein I²Q-Profil als PDF. Dein Browser öffnet dazu die Druckvorschau, dort wählst du „Als PDF speichern“.
         </p>
         <div class="footer-actions" style="justify-content:flex-start;">
           <button class="btn btn-primary" onclick="window.print()">Als PDF speichern</button>
@@ -1008,8 +1006,8 @@
 
       <div class="result-card" id="contactSection">
         <h3>Ergebnisse besprechen</h3>
-        <p style="color:var(--text-body);font-size:0.92rem;font-weight:300;line-height:1.7;margin-bottom:24px;">
-          Möchtest du deine Ergebnisse mit einem Coach besprechen? Hinterlasse deine Email-Adresse — wir melden uns bei dir.
+        <p style="color:var(--text-body);font-size:0.92rem;font-weight:400;line-height:1.7;margin-bottom:24px;">
+          Möchtest du dein Profil in einem Gespräch einordnen? Hinterlasse deine E-Mail-Adresse, dann melde ich mich bei dir.
         </p>
         <div class="download-form">
           <div class="form-field">
@@ -1025,7 +1023,7 @@
             <label class="checkbox-label" for="contactCheckbox">
               <input type="checkbox" id="contactCheckbox">
               <span class="checkbox-custom"></span>
-              <span class="checkbox-text">Bitte kontaktiere mich zu meinen Ergebnissen per Email</span>
+              <span class="checkbox-text">Bitte kontaktiere mich zu meinen Ergebnissen per E-Mail.</span>
             </label>
           </div>
           <div id="turnstileWidget" style="margin-top:18px;"></div>
@@ -1038,13 +1036,13 @@
 
       <div class="deepdive-cta">
         <h3>Vertiefung freischalten</h3>
-        <p>Möchtest du deine zwei bis drei auffälligsten Bereiche mit situativen Szenarien vertiefen? Das dauert weitere 5–8 Minuten und liefert gezieltere Erkenntnisse für dein Coaching-Gespräch.</p>
+        <p>In der Vertiefung gehst du deine zwei bis drei auffälligsten Fähigkeiten an konkreten Situationen durch. Das dauert weitere fünf bis acht Minuten und gibt einem Coaching-Gespräch eine genauere Grundlage.</p>
         <button class="btn btn-secondary" style="opacity:0.5;cursor:default">Vertiefung starten</button>
         <p class="coming-soon">Kommt demnächst</p>
       </div>
 
       <div class="print-footer">
-        <p>zukunftslust.online — I²Q Self-Assessment</p>
+        <p>zukunftslust.online · I²Q Self-Assessment</p>
       </div>
     </div>
   </div>
@@ -1079,79 +1077,79 @@ const capabilities = {
 const questions = [
   // === ERKENNEN ===
   { capId: 'welterkennung', component: 'erkennen',
-    a: 'Wenn mir ein neues Thema auf den Tisch kommt, suche ich zuerst nach vergleichbaren Situationen aus meiner Erfahrung.',
-    b: 'Wenn mir ein neues Thema auf den Tisch kommt, frage ich mich zuerst, ob meine bisherigen Erfahrungen hier überhaupt greifen.' },
+    a: 'Bei einem neuen Thema suche ich zuerst nach vergleichbaren Situationen aus meiner Erfahrung.',
+    b: 'Bei einem neuen Thema prüfe ich zuerst, ob meine bisherigen Erfahrungen hier greifen.' },
   { capId: 'welterkennung', component: 'erkennen',
-    a: 'Ich fühle mich sicher, wenn ich auch für völlig neue Vorhaben einen klaren Plan habe.',
-    b: 'Bei völlig neuen Vorhaben werde ich skeptisch, wenn der Plan zu schnell zu klar ist.' },
+    a: 'Auch bei völlig neuen Vorhaben gibt mir ein klarer Plan von Anfang an Sicherheit.',
+    b: 'Bei völlig neuen Vorhaben werde ich misstrauisch, wenn der Plan schon am Anfang sehr klar ist.' },
   { capId: 'werkzeugpassung', component: 'erkennen',
-    a: 'Vor einer wichtigen Entscheidung in unklarem Terrain sammle ich lieber noch mehr Informationen.',
-    b: 'Vor einer wichtigen Entscheidung in unklarem Terrain baue ich lieber einen schnellen Test.' },
+    a: 'Steht in unklarem Terrain eine wichtige Entscheidung an, sammle ich zuerst mehr Informationen.',
+    b: 'Steht in unklarem Terrain eine wichtige Entscheidung an, baue ich zuerst einen schnellen Test.' },
   { capId: 'werkzeugpassung', component: 'erkennen',
-    a: 'Gründliche Analyse führt in den allermeisten Fällen zu besseren Entscheidungen.',
-    b: 'In manchen Situationen bringt ein schnelles Experiment mehr Klarheit als eine ausführliche Analyse.' },
+    a: 'Eine gründliche Analyse führt auch bei neuen Vorhaben meist zu besseren Entscheidungen.',
+    b: 'Bei neuen Vorhaben bringt ein schnelles Experiment meist mehr Klarheit als eine ausführliche Analyse.' },
   { capId: 'mustererkennung', component: 'erkennen',
-    a: 'Wenn ein Kundeninterview überraschende Ergebnisse bringt, prüfe ich zuerst, ob die Stichprobe repräsentativ war.',
-    b: 'Wenn ein Kundeninterview überraschende Ergebnisse bringt, frage ich mich zuerst, was das für unsere Annahmen bedeutet.' },
+    a: 'Bringt ein Kundeninterview überraschende Ergebnisse, prüfe ich zuerst, ob die Gesprächspartner repräsentativ waren.',
+    b: 'Bringt ein Kundeninterview überraschende Ergebnisse, frage ich zuerst, was das für unsere Annahmen bedeutet.' },
   { capId: 'mustererkennung', component: 'erkennen',
-    a: 'Widersprüchliche Datenpunkte verunsichern mich — ich suche nach der einen richtigen Erklärung.',
-    b: 'Widersprüchliche Datenpunkte machen mich neugierig — sie zeigen mir, wo mein Denkmodell nicht stimmt.' },
+    a: 'Wenn Beobachtungen sich widersprechen, suche ich nach der Erklärung, die sie auflöst.',
+    b: 'Wenn Beobachtungen sich widersprechen, frage ich mich, wo mein Denkmodell nicht stimmt.' },
   { capId: 'perspektivwechsel', component: 'erkennen',
     a: 'Meine Fachexpertise hilft mir, auch in neuen Situationen schnell die richtigen Schlüsse zu ziehen.',
-    b: 'In wirklich neuen Situationen versuche ich bewusst, meine Fachexpertise beiseite zu legen und mit frischen Augen zu schauen.' },
+    b: 'In neuen Situationen lege ich meine Fachexpertise bewusst beiseite und schaue mit frischen Augen hin.' },
   { capId: 'perspektivwechsel', component: 'erkennen',
     a: 'Wenn Fachfremde Ideen einbringen, ordne ich sie fachlich ein, damit die Diskussion produktiv bleibt.',
-    b: 'Wenn Fachfremde Ideen einbringen, höre ich besonders aufmerksam hin — sie sehen oft etwas, das Experten übersehen.' },
+    b: 'Wenn Fachfremde Ideen einbringen, höre ich besonders aufmerksam hin, weil sie oft etwas sehen, das Experten übersehen.' },
   // === BEREITSCHAFT ===
   { capId: 'statusflexibilitaet', component: 'bereitschaft',
-    a: 'Ich gebe ungern zu, dass ich etwas nicht weiß, weil mein Umfeld Orientierung von mir erwartet.',
-    b: 'Mir fällt es leicht zu sagen „Davon habe ich keine Ahnung" — auch vor meinem Team.' },
+    a: 'Mein Umfeld erwartet Orientierung von mir, deshalb sage ich selten, dass ich etwas nicht weiß.',
+    b: 'Mir fällt es leicht, „Davon habe ich keine Ahnung“ zu sagen, auch vor Kolleginnen und Kollegen.' },
   { capId: 'statusflexibilitaet', component: 'bereitschaft',
-    a: 'Ich ziehe Energie daraus, als Experte wahrgenommen zu werden.',
-    b: 'Ich kann gut damit umgehen, in einem Raum der Anfänger zu sein.' },
+    a: 'Am wohlsten fühle ich mich in Runden, in denen meine Expertise gefragt ist.',
+    b: 'Es macht mir nichts aus, in einer Runde am wenigsten zu wissen.' },
   { capId: 'ambiguitaetstoleranz', component: 'bereitschaft',
-    a: 'Wenn nach zwei Meetings noch keine klare Richtung erkennbar ist, dränge ich auf eine Entscheidung.',
-    b: 'Wenn nach zwei Meetings noch keine klare Richtung erkennbar ist, sehe ich das als Zeichen, dass wir noch mehr lernen müssen.' },
+    a: 'Ist nach zwei Meetings noch keine klare Richtung erkennbar, dränge ich auf eine Entscheidung.',
+    b: 'Ist nach zwei Meetings noch keine klare Richtung erkennbar, nehme ich das als Zeichen, dass wir das Problem noch nicht genug verstanden haben.' },
   { capId: 'ambiguitaetstoleranz', component: 'bereitschaft',
-    a: 'Offene Fragen belasten mich — ich arbeite am besten, wenn die Richtung klar ist.',
-    b: 'Offene Fragen motivieren mich — sie zeigen, dass es noch etwas zu entdecken gibt.' },
+    a: 'Ich arbeite am besten, wenn die Richtung geklärt ist.',
+    b: 'Ich kann auch dann konzentriert arbeiten, wenn die Richtung noch offen ist.' },
   { capId: 'explorationsresilienz', component: 'bereitschaft',
-    a: 'Wenn nach zwei Wochen Recherche kein konkretes Ergebnis vorliegt, überdenke ich grundlegend den Ansatz.',
-    b: 'Wenn nach zwei Wochen Recherche kein konkretes Ergebnis vorliegt, schaue ich, was ich über das Problem gelernt habe — das ist der Fortschritt.' },
+    a: 'Liegt nach zwei Wochen Recherche kein konkretes Ergebnis vor, stelle ich den Ansatz grundsätzlich in Frage.',
+    b: 'Liegt nach zwei Wochen Recherche kein konkretes Ergebnis vor, schaue ich, was ich über das Problem gelernt habe, und werte das als Fortschritt.' },
   { capId: 'explorationsresilienz', component: 'bereitschaft',
-    a: 'Ich brauche sichtbare Fortschritte, um langfristig motiviert zu bleiben.',
-    b: 'Ich kann lange an etwas arbeiten, auch wenn der Fortschritt für andere unsichtbar ist.' },
+    a: 'Um über längere Zeit motiviert zu bleiben, brauche ich sichtbare Fortschritte.',
+    b: 'Ich bleibe auch dann motiviert, wenn über Wochen kein sichtbarer Fortschritt entsteht.' },
   { capId: 'entdeckerfreude', component: 'bereitschaft',
     a: 'Innovation ist ein wichtiger Teil meiner Arbeit, den ich professionell und pflichtbewusst angehe.',
-    b: 'Innovation ist der Teil meiner Arbeit, der mich am meisten begeistert — unabhängig vom Ergebnis.' },
+    b: 'Auf Innovationsarbeit freue ich mich, auch wenn offen ist, was am Ende herauskommt.' },
   { capId: 'entdeckerfreude', component: 'bereitschaft',
-    a: 'Wenn ein Projekt in unbekanntes Terrain führt, spüre ich vor allem Verantwortung.',
-    b: 'Wenn ein Projekt in unbekanntes Terrain führt, spüre ich vor allem Neugier.' },
+    a: 'Führt ein Projekt in unbekanntes Terrain, spüre ich vor allem Verantwortung.',
+    b: 'Führt ein Projekt in unbekanntes Terrain, spüre ich vor allem Neugier.' },
   // === GESTALTUNG ===
   { capId: 'erlaubnissensibilitaet', component: 'gestaltung',
     a: 'Wenn Innovation im Team stockt, liegt das meistens an fehlenden Ressourcen oder Freigaben.',
-    b: 'Wenn Innovation im Team stockt, frage ich mich zuerst, ob es an der Struktur, der Teamkultur oder an einzelnen Personen liegt.' },
+    b: 'Wenn Innovation im Team stockt, frage ich zuerst, ob es an der Organisation, am Team oder an den Einzelnen liegt.' },
   { capId: 'erlaubnissensibilitaet', component: 'gestaltung',
-    a: 'Die Gründe für Innovationsblockaden liegen auf der Hand — meist fehlt schlicht das Mandat.',
-    b: 'Ich merke oft, dass die offensichtliche Erklärung für Innovationsblockaden nicht die eigentliche Ursache ist.' },
+    a: 'Zögert ein Team, obwohl alle Freigaben da sind, liegt es meist an der Motivation der Einzelnen.',
+    b: 'Zögert ein Team, obwohl alle Freigaben da sind, frage ich, welche Erlaubnis noch fehlt.' },
   { capId: 'erlaubnisgestaltung', component: 'gestaltung',
-    a: 'Ich warte auf gute Rahmenbedingungen, bevor ich mit etwas wirklich Neuem starte.',
-    b: 'Ich schaffe mir die Rahmenbedingungen für Neues selbst, auch wenn sie nicht perfekt sind.' },
+    a: 'Bevor ich mit etwas grundlegend Neuem starte, kläre ich die Rahmenbedingungen.',
+    b: 'Ich starte mit grundlegend Neuem und schaffe mir die nötigen Rahmenbedingungen unterwegs.' },
   { capId: 'erlaubnisgestaltung', component: 'gestaltung',
-    a: 'Für Innovation braucht es ein klares Mandat und Budget von oben.',
-    b: 'Ich finde Wege, Exploration zu ermöglichen, auch ohne formales Mandat.' },
+    a: 'Wollen Kolleginnen oder Kollegen etwas Neues ausprobieren, verweise ich auf die üblichen Freigabewege.',
+    b: 'Wollen Kolleginnen oder Kollegen etwas Neues ausprobieren, helfe ich ihnen, einen Weg ohne lange Freigabeschleifen zu finden.' },
   { capId: 'schutzraumkompetenz', component: 'gestaltung',
-    a: 'Innovation sollte Teil des normalen Arbeitsalltags sein — separate Räume schaffen nur Parallelwelten.',
-    b: 'Für echte Exploration braucht es bewusst geschützte Räume mit eigenen Regeln — auch wenn sie temporär sind.' },
+    a: 'Innovation gehört in den normalen Arbeitsalltag; eigene Räume dafür schaffen Parallelwelten.',
+    b: 'Exploration braucht geschützte Räume mit eigenen Regeln, auch wenn sie nur auf Zeit bestehen.' },
   { capId: 'schutzraumkompetenz', component: 'gestaltung',
-    a: 'Mein Team muss lernen, Innovation neben dem Tagesgeschäft zu stemmen.',
-    b: 'Wenn mein Team an etwas Neuem arbeitet, schütze ich es aktiv vor operativen Anforderungen.' },
+    a: 'Wer an etwas Neuem arbeitet, muss lernen, das neben dem Tagesgeschäft zu stemmen.',
+    b: 'Wenn ich oder andere an etwas Neuem arbeiten, halte ich das Tagesgeschäft bewusst davon fern.' },
   { capId: 'uebersetzungsfaehigkeit', component: 'gestaltung',
-    a: 'Explorationsergebnisse sollten in der Sprache präsentiert werden, die sie am treffendsten wiedergibt — auch wenn das ungewohnt klingt.',
-    b: 'Ich kann dieselbe Erkenntnis sowohl einem Innovationsteam als auch einem Vorstand vermitteln — jeweils in deren Sprache.' },
+    a: 'Ich präsentiere Explorationsergebnisse so, wie sie entstanden sind, auch wenn die Sprache für Entscheider ungewohnt ist.',
+    b: 'Ich übersetze Explorationsergebnisse in die Sprache der Entscheider, etwa in Risiken, Optionen und nächste Investitionsschritte.' },
   { capId: 'uebersetzungsfaehigkeit', component: 'gestaltung',
-    a: 'Es fällt mir schwer, explorative Erkenntnisse so aufzubereiten, dass sie in klassischen Entscheidungsgremien ankommen.',
-    b: 'Ich erzähle Explorationsergebnisse bewusst in zwei Versionen: eine für das Team und eine für die Entscheider.' }
+    a: 'Im Management stelle ich Ergebnisse genauso vor wie im Team, denn gute Ergebnisse überzeugen auch ohne eigene Aufbereitung.',
+    b: 'Für das Team und für die Entscheider erzähle ich dieselben Ergebnisse in zwei verschiedenen Fassungen.' }
 ];
 
 // ============================================================
@@ -1351,19 +1349,24 @@ function generateNarrative(compScores, strengths, devFields) {
   const strongest = sorted[0][0], weakest = sorted[2][0];
   const compNames = { erkennen: 'Erkennen', bereitschaft: 'Bereitschaft', gestaltung: 'Gestaltung' };
   const compDescs = {
-    erkennen: 'Situationen kognitiv richtig einzuordnen',
-    bereitschaft: 'dich emotional auf Ungewissheit einzulassen',
-    gestaltung: 'den Kontext für Exploration aktiv zu gestalten'
+    erkennen: 'Situationen richtig einzuordnen',
+    bereitschaft: 'dich auf Ungewissheit einzulassen',
+    gestaltung: 'den Kontext für Exploration zu gestalten'
   };
+  const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
+  const e = compScores.erkennen, b = compScores.bereitschaft, g = compScores.gestaltung;
 
-  let text = `Dein Profil zeigt eine besondere Stärke im Bereich ${compNames[strongest]} — die Fähigkeit, ${compDescs[strongest]}. `;
-  if (compScores[weakest] < 2.5) text += `Der Bereich ${compNames[weakest]} bietet das größte Entwicklungspotenzial: ${compDescs[weakest]} fällt dir aktuell schwerer. `;
+  let text = `Am stärksten ausgeprägt ist in deinem Profil die Komponente ${compNames[strongest]}: die Fähigkeit, ${compDescs[strongest]}. `;
+  if (compScores[weakest] < 2.5) text += `Den meisten Entwicklungsraum zeigt die Komponente ${compNames[weakest]}. ${cap(compDescs[weakest])} fällt dir derzeit schwerer. `;
 
-  if (compScores.erkennen > 3 && compScores.bereitschaft < 2.5) text += 'Du erkennst Innovationssituationen klar, aber die emotionale Bereitschaft, dich darauf einzulassen, ist noch ausbaufähig — das kann zu Frustration führen.';
-  else if (compScores.bereitschaft > 3 && compScores.gestaltung < 2.5) text += 'Du bist emotional bereit für Exploration, aber der Kontext lässt es nicht immer zu — hier liegt ein Hebel, der deine vorhandene Energie wirksam machen kann.';
-  else if (compScores.erkennen > 3 && compScores.gestaltung > 3 && compScores.bereitschaft < 2.5) text += 'Du verstehst die Situation und kannst den Kontext gestalten — aber die innere Erlaubnis, den Expertenstatus loszulassen, könnte der Schlüssel sein.';
-  else text += 'Die Stärken in deinem Profil bilden eine gute Grundlage — im Coaching-Gespräch lohnt es sich, gezielt an den Entwicklungsfeldern zu arbeiten.';
+  // Spezifische Muster zuerst prüfen, sonst greift die allgemeinere Regel vorher
+  if (e > 3 && g > 3 && b < 2.5) text += 'Du liest Situationen klar und kannst den Kontext gestalten. Ansatzpunkt ist eher die persönliche Erlaubnis, den eigenen Expertenstatus vorübergehend loszulassen.';
+  else if (e > 3 && b < 2.5) text += 'Du erkennst, wann eine Situation Exploration verlangt, dich darauf einzulassen fällt dir aber schwerer. Diese Lücke erleben viele als Frustration: Man sieht, was zu tun wäre, und tut es trotzdem nicht.';
+  else if (b > 3 && g < 2.5) text += 'Du bist bereit, dich auf Ungewissheit einzulassen, findest im Kontext aber nicht immer den Raum dafür. Wenn du lernst, Erlaubnis für dich und andere zu gestalten, kann deine Energie mehr bewirken.';
+  else if (b > 3 && e < 2.5) text += 'Du lässt dich gern auf Neues ein, ordnest Situationen aber nicht immer klar der blauen oder roten Welt zu. Dann kann Energie in die falschen Werkzeuge fließen.';
+  else text += 'Im Gespräch lohnt es sich, bei den Entwicklungsfeldern anzusetzen und zu prüfen, ob dort eine Fähigkeit fehlt oder im Kontext blockiert ist.';
 
+  text += ' Das Profil beruht auf deiner Selbsteinschätzung und ist eine Indikation. Basisfähigkeiten wie die Welterkennung lassen sich an sich selbst schwer beobachten; ein Gespräch hilft beim Einordnen.';
   return text;
 }
 
@@ -1688,7 +1691,7 @@ async function submitContact() {
 
     if (data.success) {
       feedback.className = 'submit-feedback success';
-      feedback.textContent = 'Danke' + (name ? ', ' + name : '') + '! Deine Anfrage wurde gesendet. Wir melden uns bei dir.';
+      feedback.textContent = 'Danke' + (name ? ', ' + name : '') + '! Deine Anfrage ist angekommen. Ich melde mich bei dir.';
       feedback.style.display = 'block';
       btn.textContent = 'Gesendet';
     } else {
@@ -1702,7 +1705,7 @@ async function submitContact() {
   } catch (err) {
     console.error('Contact form error:', err);
     feedback.className = 'submit-feedback error';
-    feedback.textContent = 'Verbindungsfehler — bitte prüfe deine Internetverbindung und versuche es erneut.';
+    feedback.textContent = 'Verbindungsfehler. Bitte prüfe deine Internetverbindung und versuche es erneut.';
     feedback.style.display = 'block';
     btn.disabled = false;
     btn.textContent = 'Absenden';

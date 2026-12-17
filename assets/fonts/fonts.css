@@ -1,0 +1,14 @@
+/* Zukunftslust · lokal eingebettete Schriften (kein Abruf bei Google, DSGVO-freundlich)
+   Bebas Neue, Inter, Space Mono · SIL Open Font License 1.1 (siehe OFL-Lizenz.txt) · Quelle: Fontsource
+   Hinweis: Bebas Neue existiert nur in einer Stärke. Der Gewichtsbereich 100–900 sorgt dafür,
+   dass Überschriften (h1, h2 …), die der Browser fett setzen will, nicht künstlich verdickt werden. */
+@font-face{font-family:'Bebas Neue';font-style:normal;font-weight:100 900;font-display:swap;src:url('bebas-neue-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:300;font-display:swap;src:url('inter-latin-300-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600 900;font-display:swap;src:url('inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:italic;font-weight:100 400;font-display:swap;src:url('inter-latin-400-italic.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:italic;font-weight:500 900;font-display:swap;src:url('inter-latin-500-italic.woff2') format('woff2')}
+@font-face{font-family:'Space Mono';font-style:normal;font-weight:100 600;font-display:swap;src:url('space-mono-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Space Mono';font-style:normal;font-weight:700 900;font-display:swap;src:url('space-mono-latin-700-normal.woff2') format('woff2')}
+html{font-synthesis:none;text-rendering:optimizeLegibility}
