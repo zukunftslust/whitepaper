@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>I²Q Self-Assessment · Zukunftslust</title>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 <link rel="preload" href="assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -806,6 +805,14 @@
     border: 1px solid var(--bereitschaft-border);
     color: var(--bereitschaft);
   }
+  /* ─── NEXT COMPONENT ─── */
+  .next-intro { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-dim); font-size: 0.95rem; line-height: 1.7; color: var(--text-body); max-width: 560px; margin-left: auto; margin-right: auto; }
+  .next-intro span { display: block; font-family: 'Space Mono', monospace; font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
+  /* ─── LEGAL ─── */
+  .form-privacy { margin-top: 14px; font-size: 0.78rem; line-height: 1.6; color: var(--text-muted); }
+  .form-privacy a, .legal-footer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .legal-footer { text-align: center; padding: 40px 20px 32px; font-family: 'Space Mono', monospace; font-size: 0.65rem; letter-spacing: 1px; color: var(--text-muted); }
+  @media print { .legal-footer { display: none; } }
 </style>
 </head>
 <body>
@@ -832,6 +839,7 @@
         </div>
       </div>
 
+      <p class="next-intro"><span>Als Erstes · Erkennen</span>Die kognitive Komponente. Erkennst du, ob eine Situation nach bekannten Regeln funktioniert oder ob du dich auf unbekanntem Terrain bewegst?</p>
       <div class="footer-actions">
         <button class="btn btn-primary" onclick="startAssessment()">Assessment starten</button>
       </div>
@@ -924,8 +932,9 @@
       <span class="component-badge badge-erkennen">Erkennen — Zwischenergebnis</span>
       <h2>Dein Erkennen-Profil</h2>
       <div class="summary-scores" id="summaryErkennen"></div>
+      <p class="next-intro"><span>Als Nächstes · Bereitschaft</span>Die emotionale Komponente. Kannst du dich auf Unbekanntes einlassen, auch wenn du dafür deinen Expertenstatus vorübergehend ablegen musst?</p>
       <div class="footer-actions" style="margin-top:28px">
-        <button class="btn btn-primary" onclick="showScreen('screen-intro-bereitschaft')">Weiter zu Bereitschaft</button>
+        <button class="btn btn-primary" onclick="startComponent('bereitschaft')">Weiter zu Bereitschaft</button>
       </div>
     </div>
   </div>
@@ -935,8 +944,9 @@
       <span class="component-badge badge-bereitschaft">Bereitschaft — Zwischenergebnis</span>
       <h2>Dein Bereitschafts-Profil</h2>
       <div class="summary-scores" id="summaryBereitschaft"></div>
+      <p class="next-intro"><span>Als Nächstes · Gestaltung</span>Die kontextuelle Komponente. Schaffst du für dich und andere Bedingungen, unter denen Exploration möglich wird?</p>
       <div class="footer-actions" style="margin-top:28px">
-        <button class="btn btn-primary" onclick="showScreen('screen-intro-gestaltung')">Weiter zu Gestaltung</button>
+        <button class="btn btn-primary" onclick="startComponent('gestaltung')">Weiter zu Gestaltung</button>
       </div>
     </div>
   </div>
@@ -1027,6 +1037,7 @@
             </label>
           </div>
           <div id="turnstileWidget" style="margin-top:18px;"></div>
+          <p class="form-privacy">Mit dem Absenden erhalte ich deine Angaben und dein Ergebnisprofil per E-Mail, übermittelt über den Formulardienst Web3Forms. Spamschutz: Cloudflare Turnstile. Details in der <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>.</p>
           <div class="footer-actions" style="margin-top:20px;justify-content:flex-start;">
             <button class="btn btn-primary" id="contactSubmitBtn" onclick="submitContact()" disabled>Absenden</button>
           </div>
@@ -1048,6 +1059,8 @@
   </div>
 
 </div>
+
+<footer class="legal-footer"><a href="index.html">zukunftslust.online</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></footer>
 
 <script>
 // ============================================================
@@ -1190,7 +1203,7 @@ function updateProgress() {
   document.getElementById('progressFill').style.width = ((answered / 24) * 100) + '%';
 }
 
-function startAssessment() { showScreen('screen-intro-erkennen'); }
+function startAssessment() { startComponent('erkennen'); }
 
 function startComponent(comp) {
   currentComponent = comp;
@@ -1522,6 +1535,14 @@ let turnstileWidgetId = null;
 function initTurnstile() {
   if (turnstileWidgetId !== null) return; // already rendered
   if (typeof turnstile === 'undefined') {
+    // Turnstile erst auf der Ergebnisseite laden (Datensparsamkeit)
+    if (!document.getElementById('turnstileScript')) {
+      const sc = document.createElement('script');
+      sc.id = 'turnstileScript';
+      sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      sc.async = true;
+      document.head.appendChild(sc);
+    }
     // Turnstile API not loaded yet — retry
     setTimeout(initTurnstile, 500);
     return;
